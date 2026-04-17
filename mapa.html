@@ -1343,7 +1343,7 @@
             return result;
           }
 
-          fetch('http://localhost:5050/api/conexiones')
+          fetch('conexiones.json')
             .then(resp => resp.json())
             .then(conexiones => {
               if (window.conexionesData) {
@@ -1657,7 +1657,7 @@
           if (!id1 || !id2) {
             return Promise.reject(new Error('No se encontró el ID del nodo'));
           }
-          return fetch('http://localhost:5050/api/conexiones', {
+          return fetch('conexiones.json', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ id1, id2, tipo, nombre1: nodo1, nombre2: nodo2 })
