@@ -1,0 +1,2675 @@
+{
+    "ok": true,
+    "data": [
+        {
+            "ID_SITE": 1520,
+            "NOMBRE_EQUIPO": "CUZ-CTR-AN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 3477,
+            "NOMBRE_EQUIPO": "JUN-TMB-DN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 3201,
+            "NOMBRE_EQUIPO": "PNO-JCC-DN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 4110,
+            "NOMBRE_EQUIPO": "LBY-CMO-AN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 3868,
+            "NOMBRE_EQUIPO": "LIM-PPO-CN02",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 620,
+            "NOMBRE_EQUIPO": "LIM-LAM-CN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 3868,
+            "NOMBRE_EQUIPO": "LIM-PPO-CN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 1550,
+            "NOMBRE_EQUIPO": "ARQ-EPR-CN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 5675,
+            "NOMBRE_EQUIPO": "PNO-LLA-DN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 5497,
+            "NOMBRE_EQUIPO": "CJM-JAN-DN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 3753,
+            "NOMBRE_EQUIPO": "AYA-AYC-DN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 6424,
+            "NOMBRE_EQUIPO": "AYA-POP-DN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 5636,
+            "NOMBRE_EQUIPO": "LIM-QPA-DN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 4902,
+            "NOMBRE_EQUIPO": "ICA-CHN-DN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 1607,
+            "NOMBRE_EQUIPO": "ICA-PSC-AN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 5286,
+            "NOMBRE_EQUIPO": "AS-ICA-PuebloSanJuan",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 6424,
+            "NOMBRE_EQUIPO": "AS-AYA-POPAyacucho",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3760,
+            "NOMBRE_EQUIPO": "AS-AYA-JoseMariaArguedas",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5633,
+            "NOMBRE_EQUIPO": "AS-ARQ-PuntaBombom",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2818,
+            "NOMBRE_EQUIPO": "AS-APM-Andahuaylas",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 736,
+            "NOMBRE_EQUIPO": "rHUBArequipa",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3084,
+            "NOMBRE_EQUIPO": "rHUBSantaLuzmila",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 720,
+            "NOMBRE_EQUIPO": "rHUBTrujillo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4431,
+            "NOMBRE_EQUIPO": "ASG-PNO-PDIJuliaca",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3868,
+            "NOMBRE_EQUIPO": "ASG-LIM-PrimerPolo2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1824,
+            "NOMBRE_EQUIPO": "AS-ICA-AltoPisco",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4708,
+            "NOMBRE_EQUIPO": "ASG-HNV-SantaBarbara",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2359,
+            "NOMBRE_EQUIPO": "ASG-CUZ-PDICuzco",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 462,
+            "NOMBRE_EQUIPO": "ASG-CJM-Atahualpa",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5312,
+            "NOMBRE_EQUIPO": "AS-PIU-PDIPiura",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 739,
+            "NOMBRE_EQUIPO": "ASG-LIM-Barranca",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3093,
+            "NOMBRE_EQUIPO": "ASG-LIM-Zarate3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3787,
+            "NOMBRE_EQUIPO": "ASG-LIM-PDIHuacho",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 221,
+            "NOMBRE_EQUIPO": "AS-LIM-TamboViejo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3083,
+            "NOMBRE_EQUIPO": "ASG-LIM-LosOlivos2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3084,
+            "NOMBRE_EQUIPO": "ASG-LIM-SantaLuzmila3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2543,
+            "NOMBRE_EQUIPO": "CSG-ARQ-MarianoNicolasValcarcel",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5292,
+            "NOMBRE_EQUIPO": "AS-ICA-ParacasSur",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5828,
+            "NOMBRE_EQUIPO": "ARQ-FMM-AN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 5382,
+            "NOMBRE_EQUIPO": "LIM-SVC-DN01",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4708,
+            "NOMBRE_EQUIPO": "HNV-SBB-DN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 3007,
+            "NOMBRE_EQUIPO": "AS-APM-Chalhuahuacho",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3093,
+            "NOMBRE_EQUIPO": "CSG-LIM-Zarate2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2141,
+            "NOMBRE_EQUIPO": "CSG-LIM-Monterrico",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 8611,
+            "NOMBRE_EQUIPO": "CSG-LIM-SanFelipe",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2133,
+            "NOMBRE_EQUIPO": "CSG-LIM-Cotabambas",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2126,
+            "NOMBRE_EQUIPO": "ASG-LIM-Aviacion",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3088,
+            "NOMBRE_EQUIPO": "ASG-LIM-CamachoII",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1852,
+            "NOMBRE_EQUIPO": "AS-PNO-JuanaMaria",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2145,
+            "NOMBRE_EQUIPO": "CSG-LIM-SantaAnita",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 720,
+            "NOMBRE_EQUIPO": "CSG-LLB-PDITrujillo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 6018,
+            "NOMBRE_EQUIPO": "AS-CUZ-RepMara",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3406,
+            "NOMBRE_EQUIPO": "AS-TAC-TacnaAlta",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4449,
+            "NOMBRE_EQUIPO": "AS-PIU-CruzdeCana",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5675,
+            "NOMBRE_EQUIPO": "ASG-PNO-Llallahuani",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 740,
+            "NOMBRE_EQUIPO": "ASG-LIM-Lurin",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2107,
+            "NOMBRE_EQUIPO": "ASG-LIM-Pando",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2139,
+            "NOMBRE_EQUIPO": "AS-LIM-JockeyPlaza",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4442,
+            "NOMBRE_EQUIPO": "AS-PIU-Enace",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2105,
+            "NOMBRE_EQUIPO": "ASG-LIM-Chorrillos",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3868,
+            "NOMBRE_EQUIPO": "ASG-LIM-PrimerPolo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1735,
+            "NOMBRE_EQUIPO": "AS-UCA-Neshuya",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 6005,
+            "NOMBRE_EQUIPO": "AS-ACH-Huambacho",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 6006,
+            "NOMBRE_EQUIPO": "AS-PNO-Huancane",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 716,
+            "NOMBRE_EQUIPO": "ASG-ACH-PDIChimbote",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2935,
+            "NOMBRE_EQUIPO": "ASG-LRT-Loreto",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4514,
+            "NOMBRE_EQUIPO": "ASG-ARQ-Mogotes",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3754,
+            "NOMBRE_EQUIPO": "ASG-AYA-AyacuchoMirador",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3050,
+            "NOMBRE_EQUIPO": "ASG-MDD-Chaspi",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 719,
+            "NOMBRE_EQUIPO": "ASG-JUN-PDIHuancayo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3477,
+            "NOMBRE_EQUIPO": "ASG-JUN-Tambo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5140,
+            "NOMBRE_EQUIPO": "ASG-MQG-Moquegua",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1195,
+            "NOMBRE_EQUIPO": "ASG-CUZ-Urubamba",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3205,
+            "NOMBRE_EQUIPO": "AS-ARQ-ColiseoGranda",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 702,
+            "NOMBRE_EQUIPO": "AS-LIM-ChancayCentro",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5486,
+            "NOMBRE_EQUIPO": "AS-MDD-InambariMazuko",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5636,
+            "NOMBRE_EQUIPO": "ASG-LIM-Quipa",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5312,
+            "NOMBRE_EQUIPO": "ASG-PIU-PDIPiura2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2366,
+            "NOMBRE_EQUIPO": "AS-HNC-Tomaykichua",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 3334,
+            "NOMBRE_EQUIPO": "AS-SMT-Juanjui",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 3028,
+            "NOMBRE_EQUIPO": "AS-SMT-Bellavista",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 3025,
+            "NOMBRE_EQUIPO": "AS-SMT-Tocache",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2907,
+            "NOMBRE_EQUIPO": "AS-JUN-SanMartinDePangoa",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2599,
+            "NOMBRE_EQUIPO": "AS-CJM-DorsalAgopiti",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 6139,
+            "NOMBRE_EQUIPO": "AS-LLB-DonFrancisco",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 6424,
+            "NOMBRE_EQUIPO": "rHUBAyacucho",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 8611,
+            "NOMBRE_EQUIPO": "ASG-LIM-SanFelipe2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5038,
+            "NOMBRE_EQUIPO": "AS-PSC-HuariacaPueblo",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5960,
+            "NOMBRE_EQUIPO": "AS-TMB-FernandoBelaunde",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4264,
+            "NOMBRE_EQUIPO": "AS-LBY-MonsefuEten",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5111,
+            "NOMBRE_EQUIPO": "AS-LBY-Lambayeque2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4714,
+            "NOMBRE_EQUIPO": "ASG-TMB-GeneralMorzan2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4063,
+            "NOMBRE_EQUIPO": "AS-PIU-Paita",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 720,
+            "NOMBRE_EQUIPO": "ASG-LLB-PDITrujillo2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5107,
+            "NOMBRE_EQUIPO": "AS-LLB-ElCortijo2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 532,
+            "NOMBRE_EQUIPO": "AS-LLB-LaEsperanza2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 720,
+            "NOMBRE_EQUIPO": "AS-LLB-PDITrujillo",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 738,
+            "NOMBRE_EQUIPO": "rHUBAeropuerto",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 6338,
+            "NOMBRE_EQUIPO": "AS-JUN-MilagrosSatipo",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 105,
+            "NOMBRE_EQUIPO": "ASG-UCA-PDIPucallpa3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4101,
+            "NOMBRE_EQUIPO": "AS-PNO-Sandia",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5470,
+            "NOMBRE_EQUIPO": "AS-ACH-Huarmey",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 3560,
+            "NOMBRE_EQUIPO": "AS-ARQ-Calsur",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1318,
+            "NOMBRE_EQUIPO": "AS-CJM-SanMarcos",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2381,
+            "NOMBRE_EQUIPO": "AS-LBY-Ucupe",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 1645,
+            "NOMBRE_EQUIPO": "AS-PIU-NuevoSechura",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5708,
+            "NOMBRE_EQUIPO": "AS-LIM-MaleconChillon",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1071,
+            "NOMBRE_EQUIPO": "AS-PNO-Ayaviri",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5836,
+            "NOMBRE_EQUIPO": "AS-ARQ-Mejia",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3757,
+            "NOMBRE_EQUIPO": "AS-AYA-CoraCora",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 247,
+            "NOMBRE_EQUIPO": "AS-LIM-MiPeru",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2122,
+            "NOMBRE_EQUIPO": "rHUBColonial",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4907,
+            "NOMBRE_EQUIPO": "ASG-PIU-Chulucanas2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2754,
+            "NOMBRE_EQUIPO": "AS-ACH-PaseoDelMar",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 3753,
+            "NOMBRE_EQUIPO": "ASG-AYA-AyacuchoCentro",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4897,
+            "NOMBRE_EQUIPO": "AS-LLB-Chepen",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 7746,
+            "NOMBRE_EQUIPO": "AS-ACH-HuallancaPueblo",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4064,
+            "NOMBRE_EQUIPO": "AS-PIU-TamboGrande",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 3347,
+            "NOMBRE_EQUIPO": "AS-PSC-Oxapampa",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 1857,
+            "NOMBRE_EQUIPO": "ASG-PNO-CACPuno",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1753,
+            "NOMBRE_EQUIPO": "AS-CJM-Bambamarca",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 466,
+            "NOMBRE_EQUIPO": "AS-CJM-Cutervo",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2017,
+            "NOMBRE_EQUIPO": "AS-CJM-ElRejo",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2774,
+            "NOMBRE_EQUIPO": "AS-ARQ-Chuquibamba",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 969,
+            "NOMBRE_EQUIPO": "AS-LLB-Tayabamba",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2134,
+            "NOMBRE_EQUIPO": "AS-LIM-NuevoFelverana",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5853,
+            "NOMBRE_EQUIPO": "AS-JUN-Jauja",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 1711,
+            "NOMBRE_EQUIPO": "AS-HNC-Alomias",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 1228,
+            "NOMBRE_EQUIPO": "ASG-MDD-PuertoMaldonado",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3118,
+            "NOMBRE_EQUIPO": "rHUBSanMiguel",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5961,
+            "NOMBRE_EQUIPO": "AS-LBY-Ferrenafe",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 3022,
+            "NOMBRE_EQUIPO": "ASG-SMT-Morales2_2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4863,
+            "NOMBRE_EQUIPO": "AS-ACH-Casma",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 637,
+            "NOMBRE_EQUIPO": "ASG-LIM-NogalesCanete2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5210,
+            "NOMBRE_EQUIPO": "AS-LBY-Tuman2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4831,
+            "NOMBRE_EQUIPO": "ASG-LIM-SegundoPolo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1196,
+            "NOMBRE_EQUIPO": "AS-CUZ-Yauri",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 716,
+            "NOMBRE_EQUIPO": "ASG-ACH-PDIChimbote3",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5986,
+            "NOMBRE_EQUIPO": "AS-LLB-HermilioValdizan2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 534,
+            "NOMBRE_EQUIPO": "AS-LLB-SantaSofia2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 917,
+            "NOMBRE_EQUIPO": "AS-HNC-PuertoInca",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2977,
+            "NOMBRE_EQUIPO": "AS-PSC-PuertoBermudez",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2896,
+            "NOMBRE_EQUIPO": "ASG-JUN-LaMerced",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5380,
+            "NOMBRE_EQUIPO": "AS-JUN-SanRamon",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5552,
+            "NOMBRE_EQUIPO": "AS-CUZ-Huaynacorcor",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5670,
+            "NOMBRE_EQUIPO": "AS-LIM-SantaRosaDeLima",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1183,
+            "NOMBRE_EQUIPO": "AS-CUZ-Miradores",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1552,
+            "NOMBRE_EQUIPO": "ASG-ACH-ElPinar",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4033,
+            "NOMBRE_EQUIPO": "AS-AMZ-BaguaChica",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 798,
+            "NOMBRE_EQUIPO": "AS-AMZ-PedroRuizGallo",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5543,
+            "NOMBRE_EQUIPO": "AS-CUZ-RoyalInkaPisac",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5450,
+            "NOMBRE_EQUIPO": "ASG-ACH-Recuay",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 3083,
+            "NOMBRE_EQUIPO": "rHUBLosOlivos",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3489,
+            "NOMBRE_EQUIPO": "AS-PIU-Talara",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5219,
+            "NOMBRE_EQUIPO": "AS-LBY-ConcejoLeonardoOrtiz2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4110,
+            "NOMBRE_EQUIPO": "AS-LBY-CerroMolino2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5764,
+            "NOMBRE_EQUIPO": "AS-PNO-HuancanePueblo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3332,
+            "NOMBRE_EQUIPO": "AS-LIM-ElCuadro",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 637,
+            "NOMBRE_EQUIPO": "ASG-LIM-NogalesCanete3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 864,
+            "NOMBRE_EQUIPO": "AS-HNV-PazosAymara",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2895,
+            "NOMBRE_EQUIPO": "AS-JUN-Tarma",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 875,
+            "NOMBRE_EQUIPO": "AS-CJM-Celendin",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5404,
+            "NOMBRE_EQUIPO": "AS-HNV-PaucaraEsmeralda",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 751,
+            "NOMBRE_EQUIPO": "AS-AMZ-Chachapoyas",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 3089,
+            "NOMBRE_EQUIPO": "AS-LIM-Humboldt",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 105,
+            "NOMBRE_EQUIPO": "ASG-UCA-PDIPucallpa",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 883,
+            "NOMBRE_EQUIPO": "AS-LBY-Motupe",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 1519,
+            "NOMBRE_EQUIPO": "AS-LIM-Culebras",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4529,
+            "NOMBRE_EQUIPO": "ASG-SMT-Moyobamba",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5831,
+            "NOMBRE_EQUIPO": "ASG-ARQ-CerroGloria",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 717,
+            "NOMBRE_EQUIPO": "ASG-LBY-PDIChiclayo2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 716,
+            "NOMBRE_EQUIPO": "ASG-ACH-PDIChimbote2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 474,
+            "NOMBRE_EQUIPO": "AS-CJM-Cajabamba",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4513,
+            "NOMBRE_EQUIPO": "AS-LLB-Moche",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5457,
+            "NOMBRE_EQUIPO": "AS-ACH-Marcara",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 210,
+            "NOMBRE_EQUIPO": "AS-LIM-Botija",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1374,
+            "NOMBRE_EQUIPO": "CSG-LIM-AnconCasas",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1077,
+            "NOMBRE_EQUIPO": "AS-PNO-Azangaro",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1520,
+            "NOMBRE_EQUIPO": "ASG-CUZ-LaCultura",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 7576,
+            "NOMBRE_EQUIPO": "ASG-LIM-Ventanilla",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3085,
+            "NOMBRE_EQUIPO": "ASG-LIM-SanJuan2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2108,
+            "NOMBRE_EQUIPO": "ASG-LIM-VillaSalvador2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 821,
+            "NOMBRE_EQUIPO": "AS-LIM-Casapalca",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2865,
+            "NOMBRE_EQUIPO": "AS-LIM-LaPunta",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5168,
+            "NOMBRE_EQUIPO": "AS-PNO-PunoCentro",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2137,
+            "NOMBRE_EQUIPO": "ASG-LIM-Higuereta2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 737,
+            "NOMBRE_EQUIPO": "ASG-JUN-LaOroya",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 213,
+            "NOMBRE_EQUIPO": "AS-LIM-Totoritas",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 7575,
+            "NOMBRE_EQUIPO": "AS-ACH-Aquia",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 535,
+            "NOMBRE_EQUIPO": "AS-LLB-Chao",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5703,
+            "NOMBRE_EQUIPO": "AS-CUZ-MachuPicchu",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3868,
+            "NOMBRE_EQUIPO": "ASG-LIM-PrimerPoloIPSEC01",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3328,
+            "NOMBRE_EQUIPO": "AS-UCA-Aguaytia",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2935,
+            "NOMBRE_EQUIPO": "ASG-LRT-Loreto2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5306,
+            "NOMBRE_EQUIPO": "AS-HNC-Acomayo2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 958,
+            "NOMBRE_EQUIPO": "AS-LLB-CerroRagache2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4534,
+            "NOMBRE_EQUIPO": "AS-ICA-Nazca",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5225,
+            "NOMBRE_EQUIPO": "AS-LBY-Tucume",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5077,
+            "NOMBRE_EQUIPO": "AS-HNC-Amarilis2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 464,
+            "NOMBRE_EQUIPO": "AS-CJM-Km24Yanacocha",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 7795,
+            "NOMBRE_EQUIPO": "AS-PNO-DesaguaderoPueblo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 970,
+            "NOMBRE_EQUIPO": "AS-LLB-Chocope",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2954,
+            "NOMBRE_EQUIPO": "ASG-MDD-Inhapari",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5304,
+            "NOMBRE_EQUIPO": "AS-HNC-LasMoras2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 736,
+            "NOMBRE_EQUIPO": "AS-ARQ-PDIArequipa",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4777,
+            "NOMBRE_EQUIPO": "AS-AYA-EntradaChuschi",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3022,
+            "NOMBRE_EQUIPO": "ASG-SMT-Morales2_3",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 3204,
+            "NOMBRE_EQUIPO": "AS-ARQ-PedroDiezCanseco2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4532,
+            "NOMBRE_EQUIPO": "ASG-LRT-Nauta2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 7558,
+            "NOMBRE_EQUIPO": "AS-LBY-RequePueblo",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 3602,
+            "NOMBRE_EQUIPO": "AS-ARQ-Vitor",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1453,
+            "NOMBRE_EQUIPO": "AS-CUZ-Mollepata",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3451,
+            "NOMBRE_EQUIPO": "AS-LIM-CerroCarabayllo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3316,
+            "NOMBRE_EQUIPO": "AS-LIM-Nana",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2359,
+            "NOMBRE_EQUIPO": "rHUBCuzco",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3238,
+            "NOMBRE_EQUIPO": "AS-LIM-PlayaArica",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1189,
+            "NOMBRE_EQUIPO": "AS-CUZ-EstadioEspinar",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3300,
+            "NOMBRE_EQUIPO": "AS-LIM-Pampalibre",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2133,
+            "NOMBRE_EQUIPO": "ASG-LIM-Cotabambas3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 736,
+            "NOMBRE_EQUIPO": "ASG-ARQ-PDIArequipa3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 965,
+            "NOMBRE_EQUIPO": "AS-LLB-NuevaCampana",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 61,
+            "NOMBRE_EQUIPO": "AS-LLB-Shiracmarca",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 530,
+            "NOMBRE_EQUIPO": "AS-LLB-Huanchaco",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 1550,
+            "NOMBRE_EQUIPO": "ASG-ARQ-ElPeral2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 931,
+            "NOMBRE_EQUIPO": "AS-CUZ-Anta",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 538,
+            "NOMBRE_EQUIPO": "AS-LLB-Paijan",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5463,
+            "NOMBRE_EQUIPO": "AS-ACH-Piscobamba",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5240,
+            "NOMBRE_EQUIPO": "AS-AYA-VilcashuamanVischongo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5337,
+            "NOMBRE_EQUIPO": "AS-HNC-CerroDivisoria",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 1873,
+            "NOMBRE_EQUIPO": "AS-CUZ-SanFrancisco",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4461,
+            "NOMBRE_EQUIPO": "AS-TMB-PuntaSal",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 953,
+            "NOMBRE_EQUIPO": "AS-LLB-SantiagodeChuco",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2126,
+            "NOMBRE_EQUIPO": "ASG-LIM-Aviacion2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 550,
+            "NOMBRE_EQUIPO": "AS-CJM-Chota",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2359,
+            "NOMBRE_EQUIPO": "ASG-CUZ-PDICuzco2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 6008,
+            "NOMBRE_EQUIPO": "ASG-HNC-HuanucoCentro2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 6008,
+            "NOMBRE_EQUIPO": "ASG-HNC-HuanucoCentro3",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2560,
+            "NOMBRE_EQUIPO": "AS-HNC-SanCristobalDeHuanuco",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 241,
+            "NOMBRE_EQUIPO": "AS-LIM-PalermoCieneguilla",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 6016,
+            "NOMBRE_EQUIPO": "AS-PNO-RepetidorSara",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5473,
+            "NOMBRE_EQUIPO": "AS-ACH-Chasquitambo",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 3764,
+            "NOMBRE_EQUIPO": "ASG-SMT-SanJosedeSisa",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 896,
+            "NOMBRE_EQUIPO": "AS-CUZ-Echarate",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1387,
+            "NOMBRE_EQUIPO": "AS-LIM-Pativilca",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3356,
+            "NOMBRE_EQUIPO": "AS-MDD-HuepetuheViejo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 617,
+            "NOMBRE_EQUIPO": "AS-HNV-LircayPueblo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3868,
+            "NOMBRE_EQUIPO": "ASG-LIM-PrimerPoloIPSEC02",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 400,
+            "NOMBRE_EQUIPO": "ASG-LIM-Asia2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 7747,
+            "NOMBRE_EQUIPO": "AS-ACH-Conococha",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 3406,
+            "NOMBRE_EQUIPO": "AS-TAC-TacnaAlta2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 738,
+            "NOMBRE_EQUIPO": "ASG-LIM-Aeropuerto3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5444,
+            "NOMBRE_EQUIPO": "AS-ACH-Pacifico",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5824,
+            "NOMBRE_EQUIPO": "AS-ARQ-CiudadMunicipal",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2141,
+            "NOMBRE_EQUIPO": "ASG-LIM-Monterrico",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3868,
+            "NOMBRE_EQUIPO": "ASG-LIM-PrimerPolo4",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 7471,
+            "NOMBRE_EQUIPO": "AS-ARQ-TriunfoLaJoya",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1521,
+            "NOMBRE_EQUIPO": "AS-APM-Curahuasi",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3606,
+            "NOMBRE_EQUIPO": "AS-PNO-Yunguyo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4885,
+            "NOMBRE_EQUIPO": "AYA-CYA-AN02",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 1623,
+            "NOMBRE_EQUIPO": "AS-LIM-Manchay",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5834,
+            "NOMBRE_EQUIPO": "AS-ARQ-Apacheta",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3081,
+            "NOMBRE_EQUIPO": "ASG-LIM-Callao",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1202,
+            "NOMBRE_EQUIPO": "AS-CUZ-SantoTomas",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1716,
+            "NOMBRE_EQUIPO": "AS-LIM-CerroChoque",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1854,
+            "NOMBRE_EQUIPO": "ASG-ARQ-Mollendo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1536,
+            "NOMBRE_EQUIPO": "ASG-PNO-Huisonroque",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 397,
+            "NOMBRE_EQUIPO": "AS-CUZ-LaCantuta",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2565,
+            "NOMBRE_EQUIPO": "AS-LIM-HijosDeJerusalem",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5171,
+            "NOMBRE_EQUIPO": "ASG-PNO-Tunquini",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1129,
+            "NOMBRE_EQUIPO": "ASG-MDD-CACPuertoMaldonado",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5873,
+            "NOMBRE_EQUIPO": "AS-CUZ-Kimbiri",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 400,
+            "NOMBRE_EQUIPO": "ASG-LIM-Asia",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4084,
+            "NOMBRE_EQUIPO": "CSG-ARQ-Yanaquihua",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 974,
+            "NOMBRE_EQUIPO": "AS-LLB-AtacochaElCedro",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5070,
+            "NOMBRE_EQUIPO": "AS-UCA-AlexanderVonHumboldt",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2017,
+            "NOMBRE_EQUIPO": "CSG-CJM-ElRejo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3093,
+            "NOMBRE_EQUIPO": "rHUBZarate",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 407,
+            "NOMBRE_EQUIPO": "ASG-APM-Abancay",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1136,
+            "NOMBRE_EQUIPO": "AS-MQG-CalientaNegros",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2394,
+            "NOMBRE_EQUIPO": "ASG-APM-UripaAncoHuallo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5400,
+            "NOMBRE_EQUIPO": "CSG-HNV-Pampas",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2332,
+            "NOMBRE_EQUIPO": "AS-CUZ-Kucya",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2363,
+            "NOMBRE_EQUIPO": "AS-CUZ-Tintaya",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3338,
+            "NOMBRE_EQUIPO": "AS-ARQ-CruceArequipa",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 8425,
+            "NOMBRE_EQUIPO": "AS-LIM-Cosco",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 738,
+            "NOMBRE_EQUIPO": "ASG-LIM-Aeropuerto2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3754,
+            "NOMBRE_EQUIPO": "ASG-AYA-AyacuchoMirador2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5513,
+            "NOMBRE_EQUIPO": "AS-ARQ-Chivay",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 736,
+            "NOMBRE_EQUIPO": "ASG-ARQ-PDIArequipa2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1213,
+            "NOMBRE_EQUIPO": "AS-CUZ-DorsalChiaraje",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2109,
+            "NOMBRE_EQUIPO": "ASG-LIM-Ocharan2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3217,
+            "NOMBRE_EQUIPO": "AS-LIM-SantaMaria",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4172,
+            "NOMBRE_EQUIPO": "AS-ARQ-Characato",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1520,
+            "NOMBRE_EQUIPO": "ASG-CUZ-LaCultura2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2123,
+            "NOMBRE_EQUIPO": "AS-LIM-InternetCP",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5280,
+            "NOMBRE_EQUIPO": "AS-ICA-Tanguis",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2130,
+            "NOMBRE_EQUIPO": "AS-LIM-CempSanIsidro",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5784,
+            "NOMBRE_EQUIPO": "AS-PNO-Ilave",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3022,
+            "NOMBRE_EQUIPO": "SMT-MO2-DN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 2122,
+            "NOMBRE_EQUIPO": "ASG-LIM-Colonial2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3093,
+            "NOMBRE_EQUIPO": "CSG-LIM-Zarate",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3085,
+            "NOMBRE_EQUIPO": "CSG-LIM-SanJuan",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4882,
+            "NOMBRE_EQUIPO": "ARQ-CVD-DN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 2137,
+            "NOMBRE_EQUIPO": "ASG-LIM-Higuereta",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5825,
+            "NOMBRE_EQUIPO": "AS-ARQ-Tiabaya",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2363,
+            "NOMBRE_EQUIPO": "rAGGTintaya",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 738,
+            "NOMBRE_EQUIPO": "ASG-LIM-Aeropuerto",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2108,
+            "NOMBRE_EQUIPO": "CSG-LIM-VillaElSalvador",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3084,
+            "NOMBRE_EQUIPO": "CSG-LIM-SantaLuzmila",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3475,
+            "NOMBRE_EQUIPO": "AS-ICA-Cerrillos",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4877,
+            "NOMBRE_EQUIPO": "AS-LIM-CerroCandela2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 777,
+            "NOMBRE_EQUIPO": "ASG-MQG-PDIMoquegua",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4297,
+            "NOMBRE_EQUIPO": "ASG-LIM-LosNegritos",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2583,
+            "NOMBRE_EQUIPO": "AS-APM-Collpa",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1344,
+            "NOMBRE_EQUIPO": "AS-MDD-Planchon",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4933,
+            "NOMBRE_EQUIPO": "AS-AYA-Puquio",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5451,
+            "NOMBRE_EQUIPO": "AS-ACH-ChavinDeHuantar",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5270,
+            "NOMBRE_EQUIPO": "AS-ICA-RaulBoza",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3287,
+            "NOMBRE_EQUIPO": "ASG-LIM-Mala",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1191,
+            "NOMBRE_EQUIPO": "AS-CUZ-PlazaCalca",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2962,
+            "NOMBRE_EQUIPO": "AS-MDD-CafetalMavila",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 908,
+            "NOMBRE_EQUIPO": "AS-LIM-HuauraPueblo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5769,
+            "NOMBRE_EQUIPO": "AS-PNO-Moropacco",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5176,
+            "NOMBRE_EQUIPO": "AS-PNO-Ananea",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3289,
+            "NOMBRE_EQUIPO": "AS-LIM-PlayaCerroAzul",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4885,
+            "NOMBRE_EQUIPO": "AS-AYA-CerroYanaorco",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2698,
+            "NOMBRE_EQUIPO": "AS-CUZ-QuiquijanaCusipata",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5785,
+            "NOMBRE_EQUIPO": "AS-PNO-Acora",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3868,
+            "NOMBRE_EQUIPO": "ASG-LIM-PrimerPolo3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 825,
+            "NOMBRE_EQUIPO": "AS-ARQ-Chala",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 105,
+            "NOMBRE_EQUIPO": "ASG-UCA-PDIPucallpa2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3391,
+            "NOMBRE_EQUIPO": "AS-ARQ-ChivayPueblo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1388,
+            "NOMBRE_EQUIPO": "AS-LIM-Huaral",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1737,
+            "NOMBRE_EQUIPO": "AS-HNV-Acostambo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5829,
+            "NOMBRE_EQUIPO": "ASG-ARQ-Atiquipa",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 405,
+            "NOMBRE_EQUIPO": "AS-AYA-Tambo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1201,
+            "NOMBRE_EQUIPO": "AS-CUZ-Urcos",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1207,
+            "NOMBRE_EQUIPO": "AS-CUZ-Jajayacta",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2144,
+            "NOMBRE_EQUIPO": "ASG-LIM-SanLuis",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 7578,
+            "NOMBRE_EQUIPO": "rHUBPOPSanFelipe2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5648,
+            "NOMBRE_EQUIPO": "AS-PNO-LaRinconada",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5175,
+            "NOMBRE_EQUIPO": "AS-PNO-Desaguadero",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2109,
+            "NOMBRE_EQUIPO": "CSG-LIM-Ocharan",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 910,
+            "NOMBRE_EQUIPO": "CSG-CJM-TruckJaen",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2548,
+            "NOMBRE_EQUIPO": "ASG-TAC-PDITacna",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3754,
+            "NOMBRE_EQUIPO": "AYA-AYM-DN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 3416,
+            "NOMBRE_EQUIPO": "AS-AYA-Vinchos",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1544,
+            "NOMBRE_EQUIPO": "AS-ARQ-ElFaro",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1186,
+            "NOMBRE_EQUIPO": "AS-CUZ-SanJeronimo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1102,
+            "NOMBRE_EQUIPO": "AS-ARQ-FranciscoBolognesi2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2839,
+            "NOMBRE_EQUIPO": "AS-LIM-Jicamarca",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1607,
+            "NOMBRE_EQUIPO": "AS-ICA-Pisco",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3090,
+            "NOMBRE_EQUIPO": "ASG-LIM-RafaelEscardo2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3085,
+            "NOMBRE_EQUIPO": "ASG-LIM-SanJuan3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3084,
+            "NOMBRE_EQUIPO": "ASG-LIM-SantaLuzmila4",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3093,
+            "NOMBRE_EQUIPO": "ASG-LIM-Zarate4",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1058,
+            "NOMBRE_EQUIPO": "AS-ACH-KimanAyllu2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5355,
+            "NOMBRE_EQUIPO": "AS-LIM-Carapongo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5341,
+            "NOMBRE_EQUIPO": "AS-HNC-LasPalmasHuanuco",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 8425,
+            "NOMBRE_EQUIPO": "AS-LIM-Cosco2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3018,
+            "NOMBRE_EQUIPO": "AS-APM-CristoDeLosAndes",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2392,
+            "NOMBRE_EQUIPO": "AS-ARQ-Uraca",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1734,
+            "NOMBRE_EQUIPO": "AS-UCA-PucallpaCentro",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3118,
+            "NOMBRE_EQUIPO": "ASG-LIM-SanMiguel",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5825,
+            "NOMBRE_EQUIPO": "AS-ARQ-Tiabaya2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3411,
+            "NOMBRE_EQUIPO": "AS-ARQ-NuevoOcona",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4302,
+            "NOMBRE_EQUIPO": "AS-CUZ-Quillabamba",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2149,
+            "NOMBRE_EQUIPO": "AS-LIM-Vallejo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5820,
+            "NOMBRE_EQUIPO": "AS-ARQ-RamonCastilla2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2548,
+            "NOMBRE_EQUIPO": "ASG-TAC-PDITacna2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 548,
+            "NOMBRE_EQUIPO": "AS-LIM-TorreLarcoMar",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 715,
+            "NOMBRE_EQUIPO": "ASG-CJM-PDICajamarca3",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2408,
+            "NOMBRE_EQUIPO": "AS-LIM-Cajatambo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4068,
+            "NOMBRE_EQUIPO": "AS-PIU-Ayabaca2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2126,
+            "NOMBRE_EQUIPO": "ASG-LIM-Aviacion3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2586,
+            "NOMBRE_EQUIPO": "AS-SMT-PampaHermosa",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 719,
+            "NOMBRE_EQUIPO": "ASG-JUN-PDIHuancayo2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 740,
+            "NOMBRE_EQUIPO": "ASG-LIM-Lurin2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1563,
+            "NOMBRE_EQUIPO": "ASG-LLB-EntradaPacasmayo2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 861,
+            "NOMBRE_EQUIPO": "ASG-SMT-Rioja",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 717,
+            "NOMBRE_EQUIPO": "ASG-LBY-PDIChiclayo3",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5675,
+            "NOMBRE_EQUIPO": "ASG-PNO-Llallahuani3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3477,
+            "NOMBRE_EQUIPO": "ASG-JUN-Tambo2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 720,
+            "NOMBRE_EQUIPO": "ASG-LLB-PDITrujillo3",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 6366,
+            "NOMBRE_EQUIPO": "AS-LIM-ChilcaCarretera",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2956,
+            "NOMBRE_EQUIPO": "AS-MDD-Huepetuhe",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2122,
+            "NOMBRE_EQUIPO": "ASG-LIM-Colonial3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2122,
+            "NOMBRE_EQUIPO": "ASG-LIM-Colonial4",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 8611,
+            "NOMBRE_EQUIPO": "ASG-LIM-SanFelipe3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5580,
+            "NOMBRE_EQUIPO": "AS-LLB-PalmerasDeGolf",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5451,
+            "NOMBRE_EQUIPO": "AS-ACH-ChavinDeHuantar2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 870,
+            "NOMBRE_EQUIPO": "AS-ACH-Huari2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4649,
+            "NOMBRE_EQUIPO": "AS-AMZ-Chiriaco",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5228,
+            "NOMBRE_EQUIPO": "AS-LBY-Chongoyape",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2281,
+            "NOMBRE_EQUIPO": "AS-PIU-Morropon2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 719,
+            "NOMBRE_EQUIPO": "ASG-JUN-PDIHuancayo3",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 3407,
+            "NOMBRE_EQUIPO": "AS-TAC-Tarata",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5830,
+            "NOMBRE_EQUIPO": "AS-ARQ-Pedregal2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3604,
+            "NOMBRE_EQUIPO": "AS-ARQ-Yauca",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1744,
+            "NOMBRE_EQUIPO": "AS-ACH-Huamanchacata2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5443,
+            "NOMBRE_EQUIPO": "AS-ACH-Meiggs2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 433,
+            "NOMBRE_EQUIPO": "AS-PIU-LasLomas2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2107,
+            "NOMBRE_EQUIPO": "ASG-LIM-Pando2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3083,
+            "NOMBRE_EQUIPO": "CSG-LIM-LosOlivos",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2140,
+            "NOMBRE_EQUIPO": "ASG-LIM-LaMolina",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3201,
+            "NOMBRE_EQUIPO": "AS-PNO-JuliacaCentro",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2131,
+            "NOMBRE_EQUIPO": "AS-LIM-POPChacarilla",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2057,
+            "NOMBRE_EQUIPO": "AS-LIM-CaminoImperial2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3742,
+            "NOMBRE_EQUIPO": "AS-TAC-CerroPara2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3399,
+            "NOMBRE_EQUIPO": "ASG-TAC-NuevaTacna2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5914,
+            "NOMBRE_EQUIPO": "AS-LIM-Calle1",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4317,
+            "NOMBRE_EQUIPO": "AS-PNO-Pilcopata",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 7577,
+            "NOMBRE_EQUIPO": "ASG-LIM-Angamos",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2129,
+            "NOMBRE_EQUIPO": "AS-LIM-PardoyAliaga",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3672,
+            "NOMBRE_EQUIPO": "AS-JUN-Carhuamayo",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2108,
+            "NOMBRE_EQUIPO": "ASG-LIM-VillaSalvador3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4460,
+            "NOMBRE_EQUIPO": "AS-TMB-Zorritos",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4060,
+            "NOMBRE_EQUIPO": "AS-PIU-MancoraNorte",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4198,
+            "NOMBRE_EQUIPO": "AS-PIU-Sullana2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2861,
+            "NOMBRE_EQUIPO": "AS-LRT-2deMayo2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2806,
+            "NOMBRE_EQUIPO": "AS-CJM-SantaApolonia",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4857,
+            "NOMBRE_EQUIPO": "AS-CJM-CarreteraBanosDelInca",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4462,
+            "NOMBRE_EQUIPO": "AS-TMB-Zarumilla",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2976,
+            "NOMBRE_EQUIPO": "AS-PSC-CiudadConstitucion",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 7676,
+            "NOMBRE_EQUIPO": "AS-LBY-GrauPicsi",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 3337,
+            "NOMBRE_EQUIPO": "AS-JUN-Chupaca",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5323,
+            "NOMBRE_EQUIPO": "AS-HNC-Aucayacu",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4714,
+            "NOMBRE_EQUIPO": "ASG-TMB-GeneralMorzan",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2351,
+            "NOMBRE_EQUIPO": "AS-LIM-Supe",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 869,
+            "NOMBRE_EQUIPO": "AS-ACH-Aczo",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4444,
+            "NOMBRE_EQUIPO": "AS-PIU-LosOrganos",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 473,
+            "NOMBRE_EQUIPO": "AS-CJM-SanIgnacio",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2938,
+            "NOMBRE_EQUIPO": "AS-LRT-Yurimaguas",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 3596,
+            "NOMBRE_EQUIPO": "AS-PSC-VillaRica",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4447,
+            "NOMBRE_EQUIPO": "AS-PIU-Huancabamba",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5199,
+            "NOMBRE_EQUIPO": "AS-LBY-LorayLora2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2133,
+            "NOMBRE_EQUIPO": "ASG-LIM-Cotabambas5",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4539,
+            "NOMBRE_EQUIPO": "AS-SMT-NuevaCajamarca",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5112,
+            "NOMBRE_EQUIPO": "ASG-LBY-LaVictoria2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5527,
+            "NOMBRE_EQUIPO": "AS-LLB-MineraHorizonte",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5576,
+            "NOMBRE_EQUIPO": "AS-JUN-SantaRosadeSacco",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 7831,
+            "NOMBRE_EQUIPO": "AS-ACH-Santa",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5456,
+            "NOMBRE_EQUIPO": "AS-ACH-Caraz",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2805,
+            "NOMBRE_EQUIPO": "AS-CJM-Chilete",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 858,
+            "NOMBRE_EQUIPO": "AS-APM-Chapimarca",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2133,
+            "NOMBRE_EQUIPO": "ASG-LIM-Cotabambas4",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4889,
+            "NOMBRE_EQUIPO": "AS-AMZ-BaguaGrande",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4058,
+            "NOMBRE_EQUIPO": "AS-PIU-Concordia2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5327,
+            "NOMBRE_EQUIPO": "AS-HNC-Huacrachuco",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 1230,
+            "NOMBRE_EQUIPO": "AS-CJM-CajamarcaCentro",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 1028,
+            "NOMBRE_EQUIPO": "AS-LBY-POPOlmos2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4527,
+            "NOMBRE_EQUIPO": "AS-LBY-Morrope",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 948,
+            "NOMBRE_EQUIPO": "ASG-LLB-Trujillo2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5507,
+            "NOMBRE_EQUIPO": "AS-LBY-Pimentel",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 588,
+            "NOMBRE_EQUIPO": "AS-ACH-Carhuaz",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2311,
+            "NOMBRE_EQUIPO": "AS-PIU-Tablazo",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5497,
+            "NOMBRE_EQUIPO": "ASG-CJM-JaenNorte",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 442,
+            "NOMBRE_EQUIPO": "AS-ACH-HuaracPampa",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 445,
+            "NOMBRE_EQUIPO": "AS-ACH-Wilcahuain",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5305,
+            "NOMBRE_EQUIPO": "AS-HNC-Ambo",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 6401,
+            "NOMBRE_EQUIPO": "AS-HNC-PDIHuanuco2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4254,
+            "NOMBRE_EQUIPO": "AS-CJM-Pindoc",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 612,
+            "NOMBRE_EQUIPO": "AS-LLB-PuenteViru",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 1797,
+            "NOMBRE_EQUIPO": "ASG-PIU-SanMartindePiura2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4920,
+            "NOMBRE_EQUIPO": "AS-ACH-Coishco",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 910,
+            "NOMBRE_EQUIPO": "AS-CJM-TruckJaen",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4059,
+            "NOMBRE_EQUIPO": "AS-PIU-Catacaos",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 470,
+            "NOMBRE_EQUIPO": "AS-CJM-OdebrechOriente",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4554,
+            "NOMBRE_EQUIPO": "AS-LLB-Otuzco",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2137,
+            "NOMBRE_EQUIPO": "ASG-LIM-Higuereta3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2140,
+            "NOMBRE_EQUIPO": "ASG-LIM-LaMolina2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3083,
+            "NOMBRE_EQUIPO": "ASG-LIM-LosOlivos3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2109,
+            "NOMBRE_EQUIPO": "ASG-LIM-Ocharan3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5566,
+            "NOMBRE_EQUIPO": "AS-PSC-Chaupimarca",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2903,
+            "NOMBRE_EQUIPO": "AS-JUN-Mazamari",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 1562,
+            "NOMBRE_EQUIPO": "AS-LLB-EntradaLaredo",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 4648,
+            "NOMBRE_EQUIPO": "AS-ACH-Sihuas",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 428,
+            "NOMBRE_EQUIPO": "AS-HNC-TingoMaria2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 2952,
+            "NOMBRE_EQUIPO": "ASG-LRT-PDILoreto2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 715,
+            "NOMBRE_EQUIPO": "ASG-CJM-PDICajamarca2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 1520,
+            "NOMBRE_EQUIPO": "CUZ-CTR-DN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 462,
+            "NOMBRE_EQUIPO": "CJM-ATH-DN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 1550,
+            "NOMBRE_EQUIPO": "ARQ-EPR-CN02",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 716,
+            "NOMBRE_EQUIPO": "ACH-PDI-DN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 5443,
+            "NOMBRE_EQUIPO": "ACH-MGG-DN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 948,
+            "NOMBRE_EQUIPO": "LLB-TRJ-CN01",
+            "VENDOR": "NOKIA"
+        },
+        {
+            "ID_SITE": 5309,
+            "NOMBRE_EQUIPO": "AS-HNC-ChavinilloCahuac",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 861,
+            "NOMBRE_EQUIPO": "ASG-SMT-Rioja",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 831,
+            "NOMBRE_EQUIPO": "AS-ICA-Tate",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2344,
+            "NOMBRE_EQUIPO": "AS-CUZ-SiviaPichari",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2133,
+            "NOMBRE_EQUIPO": "ASG-LIM-Cotabambas2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2122,
+            "NOMBRE_EQUIPO": "ASG-LIM-Colonial",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2145,
+            "NOMBRE_EQUIPO": "ASG-LIM-SantaAnita3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5082,
+            "NOMBRE_EQUIPO": "ASG-PNO-Antauta",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2105,
+            "NOMBRE_EQUIPO": "ASG-LIM-Chorrillos2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5675,
+            "NOMBRE_EQUIPO": "ASG-PNO-Llallahuani2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2899,
+            "NOMBRE_EQUIPO": "AS-JUN-SatipoCentro2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5357,
+            "NOMBRE_EQUIPO": "ASG-LIM-LaCantuta",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1761,
+            "NOMBRE_EQUIPO": "AS-LLB-EstadioHuamachuco2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5828,
+            "NOMBRE_EQUIPO": "AS-ARQ-FreeportMcMoran",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3501,
+            "NOMBRE_EQUIPO": "AS-CUZ-Sicuani",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5523,
+            "NOMBRE_EQUIPO": "AS-AYA-Huanta",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5791,
+            "NOMBRE_EQUIPO": "AS-PNO-DorsalGuayaca",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 463,
+            "NOMBRE_EQUIPO": "AS-CJM-MiradorYanacocha",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 462,
+            "NOMBRE_EQUIPO": "ASG-CJM-Atahualpa2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 6783,
+            "NOMBRE_EQUIPO": "AS-ARQ-CerroVerde",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 718,
+            "NOMBRE_EQUIPO": "ASG-ICA-PDIIca2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2106,
+            "NOMBRE_EQUIPO": "ASG-LIM-Ingenieria2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3429,
+            "NOMBRE_EQUIPO": "AS-LIM-SaritaColonia",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4908,
+            "NOMBRE_EQUIPO": "AS-CUZ-Churcana",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4183,
+            "NOMBRE_EQUIPO": "AS-ARQ-LaPunta",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 9091,
+            "NOMBRE_EQUIPO": "ASG-LIM-CamachoII2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2576,
+            "NOMBRE_EQUIPO": "AS-JUN-RioColorado2",
+            "VENDOR": "ZTE"
+        },
+        {
+            "ID_SITE": 5687,
+            "NOMBRE_EQUIPO": "AS-LIM-PucusanaPueblo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 7584,
+            "NOMBRE_EQUIPO": "AS-PNO-Valquiria",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2145,
+            "NOMBRE_EQUIPO": "ASG-LIM-SantaAnita2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 7498,
+            "NOMBRE_EQUIPO": "AS-PNO-BrujulaDorada",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2163,
+            "NOMBRE_EQUIPO": "AS-LIM-ElRosario",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1100,
+            "NOMBRE_EQUIPO": "ASG-TAC-BocaDelRio",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4578,
+            "NOMBRE_EQUIPO": "AS-ICA-LasDunas",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 7578,
+            "NOMBRE_EQUIPO": "ASG-LIM-POPSanFelipe2",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 718,
+            "NOMBRE_EQUIPO": "ASG-ICA-PDIIca",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4902,
+            "NOMBRE_EQUIPO": "ASG-ICA-Chincha",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3868,
+            "NOMBRE_EQUIPO": "AS-LIM-PrimerPolo",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2365,
+            "NOMBRE_EQUIPO": "AS-LIM-TomasValle",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 5050,
+            "NOMBRE_EQUIPO": "AS-ARQ-15DeAgosto",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2329,
+            "NOMBRE_EQUIPO": "AS-CUZ-Quellouno",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2105,
+            "NOMBRE_EQUIPO": "ASG-LIM-Chorrillos3",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3203,
+            "NOMBRE_EQUIPO": "AS-ARQ-Pachacutec",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 2326,
+            "NOMBRE_EQUIPO": "AS-CUZ-KiteniProgreso",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3220,
+            "NOMBRE_EQUIPO": "AS-LIM-Mepsa",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 3308,
+            "NOMBRE_EQUIPO": "AS-LIM-Oyon",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 1395,
+            "NOMBRE_EQUIPO": "AS-LIM-PlazaBolognesi",
+            "VENDOR": "HUAWEI"
+        },
+        {
+            "ID_SITE": 4431,
+            "NOMBRE_EQUIPO": "ASG-PNO-PDIJuliaca2",
+            "VENDOR": "HUAWEI"
+        }
+    ]
+}
